@@ -88,6 +88,8 @@ func (a *App) layout(g *gocui.Gui) error {
 		v.Highlight = true
 		v.SelBgColor = gocui.ColorBlue
 		v.SelFgColor = gocui.ColorWhite
+		// Set rounded border using custom frame runes
+		v.FrameRunes = []rune{'─', '│', '╭', '╮', '╰', '╯'}
 		a.updateModelsView()
 		
 		if _, err := g.SetCurrentView(MODELS_VIEW); err != nil {
