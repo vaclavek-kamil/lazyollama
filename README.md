@@ -114,15 +114,8 @@ lazyollama
 ```
 
 **Interface:**
-```
-┌─Models──────────────────────────────────────────┐
-│ ● qwen2.5-coder:7b                              │
-│ ○ llama3.2:3b                                   │
-│                                                 │
-│                                                 │
-└─────────────────────────────────────────────────┘
- [j/k] navigate [Enter] chat [x] stop [r] refresh [q] quit
-```
+
+![LazyOllama Screenshot](screenshot.png)
 
 **Controls:**
 - `j/k` - Navigate up/down through models
